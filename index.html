@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Shop Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="header">
+    <div class="logo-container">
+        <!-- 📱 This is your new Logo Image -->
+        <img src="https://cdn-icons-png.flaticon.com/512/3159/3159066.png" alt="Logo" class="logo-img">
+        <h1 class="logo-text">MOBILE SHOP</h1>
+    </div>
+    <div class="controls">
+        <input type="text" id="search" placeholder="Search models...">
+        <select id="filter">
+            <option value="all">All Brands</option>
+            <option value="apple">Apple</option>
+            <option value="samsung">Samsung</option>
+            <option value="xiaomi">Xiaomi</option>
+        </select>
+    </div>
+    <button class="cart-btn" onclick="toggleCart()">
+        🛒 Cart (<span id="count">0</span>)
+    </button>
+</header> 
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>MOBILE PHONE</h1>
+            <p>Premium phones at unbeatable prices.</p>
+        </section>
+        <div id="products" class="products"></div>
+    </main>
+
+    <!-- 🛒 CART DRAWER -->
+    <div id="cart" class="cart hidden">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h2>Your Cart</h2>
+            <button onclick="toggleCart()" style="background:none; border:none; font-size:20px; cursor:pointer;">✕</button>
+        </div>
+        <hr>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <h3>Total: $<span id="total">0.00</span></h3>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- 📱 CONTACT BUTTON BAR -->
+    <div class="contact-bar">
+        <a href="tel:+1234567890" class="btn tel">📞 Call Us</a>
+        <a href="mailto:support@mobileshop.com" class="btn email">✉️ Email</a>
+        <a href="https://t.me/YourUsername" target="_blank" class="btn tg">✈️ Telegram</a>
+    </div>
+
+    <footer>
+        <p>© 2026 MOBILE SHOP | Tech excellence delivered.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
